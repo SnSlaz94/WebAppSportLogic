@@ -26,9 +26,7 @@
                             string? userRole = User.Claims.FirstOrDefault(c => c.Type == ClaimTypes.Role)?.Value;
                         }
 
-                        @* ============================================= *@
                         @* A. ENLACE DE INICIO/CIERRE DE SESIÓN (LOGIN/LOGOUT) *@
-                        @* ============================================= *@
                         <li class="nav-item">
                             @if (User.Identity.IsAuthenticated)
                             {
@@ -44,9 +42,8 @@
                             }
                         </li>
 
-                        @* ============================================= *@
+
                         @* B. ENLACES VISIBLES POR ROLES *@
-                        @* ============================================= *@
                         @if (User.Identity.IsAuthenticated)
                         {
                             @* Home y Privacy siempre visibles para autenticados *@
